@@ -8,3 +8,11 @@ This is a macropad I have designed for the Hack Club Forge event and is my first
 
 <img width="844" height="317" alt="image" src="https://github.com/user-attachments/assets/631efe86-36d7-4d39-bb53-4be198a03c2b" />
 
+BOM:
+1x SEEED XIAO-RP-2040
+2x SK6812 MINI LEDs
+4x MX-Style Switches
+1x EC11E Rotary Encoder
+1x Upper Case
+1x Lower Case
+4x DSA Keycaps
