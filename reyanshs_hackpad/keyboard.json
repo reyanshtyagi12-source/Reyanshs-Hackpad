@@ -1,0 +1,46 @@
+{
+    "manufacturer": "Reyansh Tyagi",
+    "keyboard_name": "reyanshs_hackpad",
+    "maintainer": "reyanshtyagi12-source",
+    "bootloader": "rp2040",
+    "diode_direction": "COL2ROW",
+    "features": {
+        "bootmagic": true,
+        "extrakey": true,
+        "mousekey": true,
+        "nkro": true,
+        "encoder": true,
+        "encoder_map": true
+    },
+    "encoder": {
+        "rotary": [
+            {"pin_a": "GP0", "pin_b": "GP7"}
+        ]
+    },
+    "matrix_pins": {
+        "direct": [
+            ["GP3", "GP2"],
+            ["GP4", "GP1"],
+            ["GP29", null]
+            
+        ]
+    },
+    "processor": "RP2040",
+    "url": "https://github.com/reyanshtyagi12-source/Reyanshs-Hackpad",
+    "usb": {
+        "device_version": "1.0.0",
+        "pid": "0x0000",
+        "vid": "0xFEED"
+    },
+    "layouts": {
+        "LAYOUT": {
+            "layout": [
+                {"matrix": [0, 0], "x": 0, "y": 0},
+                {"matrix": [0, 1], "x": 1, "y": 0},
+                {"matrix": [1, 0], "x": 0, "y": 1},
+                {"matrix": [1, 1], "x": 1, "y": 1},
+                {"matrix": [2, 0], "x": 1, "y": 2}
+            ]
+        }
+    }
+}
